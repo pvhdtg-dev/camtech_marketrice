@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Không Tìm Thấy Trang | CAMTECH</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #0f172a;
+            color: #fff;
+            text-align: center;
+            padding: 24px;
+        }
+        .error-container { max-width: 500px; }
+        .error-icon {
+            font-size: 5rem;
+            color: #f59e0b;
+            margin-bottom: 24px;
+        }
+        .error-code {
+            font-size: 8rem;
+            font-weight: 800;
+            line-height: 1;
+            background: linear-gradient(135deg, #0ea5e9, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 16px;
+        }
+        .error-title {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+        .error-desc {
+            color: #94a3b8;
+            margin-bottom: 32px;
+            line-height: 1.7;
+        }
+        .btn-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            background: #f59e0b;
+            color: #fff;
+            border-radius: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        .btn-home:hover {
+            background: #d97706;
+            transform: translateY(-2px);
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 48px;
+        }
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: #0c4a6e;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+        .logo-text { display: flex; flex-direction: column; text-align: left; }
+        .logo-main { font-size: 1.4rem; font-weight: 800; color: #fff; }
+        .logo-sub { font-size: 0.7rem; color: #94a3b8; }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <div class="logo">
+            <div class="logo-icon">C</div>
+            <div class="logo-text">
+                <span class="logo-main">CAMTECH</span>
+                <span class="logo-sub">CÔNG TY TNHH</span>
+            </div>
+        </div>
+        <div class="error-icon"><i class="fas fa-exclamation-triangle"></i></div>
+        <div class="error-code">404</div>
+        <h1 class="error-title">Không Tìm Thấy Trang</h1>
+        <p class="error-desc">
+            Trang bạn đang tìm kiếm không tồn tại hoặc đã được di chuyển.<br>
+            Vui lòng kiểm tra lại đường dẫn hoặc quay về trang chủ.
+        </p>
+        <a href="/" class="btn-home">
+            <i class="fas fa-home"></i>
+            <span>Về Trang Chủ</span>
+        </a>
+    </div>
+</body>
+</html>
